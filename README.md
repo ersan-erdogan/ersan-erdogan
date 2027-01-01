@@ -1,16 +1,13 @@
-## Hi there 👋
+## Hi, I'm Erşan 👋
 
-<!--
-**ersan-erdogan/ersan-erdogan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Salesforce Certified Administrator and Platform Developer based in London.
 
-Here are some ideas to get you started:
+**Skills:** Apex, Lightning Web Components, Flow, REST integrations, security model, test classes
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Background:** CRM and product roles in banking, then founder of hospitality and retail startups in São Paulo
+
+**Currently building:** a banking case tracker on Salesforce
+
+**Languages:** English, Portuguese, Turkish
+
+**Looking for:** junior and mid-level Salesforce roles in London
